@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose up *)",
+      "Bash(docker compose up *)",
+      "Bash(npx prisma *)",
+      "Bash(docker compose *)",
+      "Skill(update-config)",
+      "Bash(python3 skill-creator/scripts/init_skill.py db-analyze --path .)",
+      "Bash(python3 skill-creator/scripts/init_skill.py db-migration-check --path .)",
+      "Bash(python3 skill-creator/scripts/init_skill.py text-to-sql --path .)",
+      "Bash(grep -E \"\\\\.\\(md|yml|yaml\\)$\")",
+      "Bash(mv .claude/prompts-JCT.md prompts/)",
+      "Bash(mv .claude/meta-prompt-lti-schema.md prompts/)"
+    ]
+  }
+}
